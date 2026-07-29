@@ -1,0 +1,7 @@
+page_images/
+temp_chunks/
+ocr_results/
+page_ocr_texts/
+ocr_bin
+combined_raw.txt
+*.log
