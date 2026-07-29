@@ -5,3 +5,5 @@ page_ocr_texts/
 ocr_bin
 combined_raw.txt
 *.log
+batch2_raw.txt
+batch3_raw.txt
